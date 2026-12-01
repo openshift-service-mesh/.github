@@ -509,3 +509,9 @@ commits:
     date: 2026-10-16 19:20:08 +0200
     found: true
     isPermanent: false
+  - sha: 1d52596a46fbecf1c3bd1f02153084e30a4933ca
+    title: '[release-1.31] Automator: Update ztunnel (#1066)'
+    author: openshift-service-mesh-bot
+    date: 2026-11-25 05:55:17 +0000
+    found: true
+    hide: true
