@@ -573,3 +573,9 @@ commits:
     date: 2026-11-12 13:16:18 +0100
     found: true
     isPermanent: true
+  - sha: 38a2fe153949e3c1ddad96fe35a6458a707dbdca
+    title: '[release-1.26] Bump Go to 1.26.9 and golang.org/x/net to v0.62.0 (CVE-2026-78660, CVE-2026-78661) (#1105)'
+    author: Matej Kralik
+    date: 2026-12-04 14:58:36 +0100
+    found: true
+    isPermanent: false

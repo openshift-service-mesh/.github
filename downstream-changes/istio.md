@@ -2,6 +2,9 @@
 ## Overview
 | Title | master | release-1.31 | release-1.30 | release-1.28 | release-1.27 | release-1.26 | release-1.24 |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| [release-1.26] Bump Go to 1.26.9 and golang.org/x/net to v0.62.0 (CVE-2026-78660, CVE-2026-78661) ([#1105](https://github.com/openshift-service-mesh/istio/issues/1105)) | :x: | :x: | :x: | :x: | :x: | :white_check_mark: | :x: |
+| [release-1.28] Bump Go to 1.26.9 and golang.org/x/net to v0.62.0 (CVE-2026-78660, CVE-2026-78661) ([#1107](https://github.com/openshift-service-mesh/istio/issues/1107)) | :x: | :x: | :x: | :white_check_mark: | :x: | :x: | :x: |
+| [release-1.27] Bump Go to 1.26.9 and golang.org/x/net to v0.62.0 (CVE-2026-78660, CVE-2026-78661) ([#1106](https://github.com/openshift-service-mesh/istio/issues/1106)) | :x: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | gateway: don't drop config when istio.io/rev label changes ([#1068](https://github.com/openshift-service-mesh/istio/issues/1068)) | :x: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | gateway: don't drop config when istio.io/rev label changes ([#1067](https://github.com/openshift-service-mesh/istio/issues/1067)) | :x: | :x: | :x: | :white_check_mark: | :x: | :x: | :x: |
 | test: Add multi revision test flow to sail deployment ([#1038](https://github.com/openshift-service-mesh/istio/issues/1038)) | :x: | :warning: | :white_check_mark: | :x: | :x: | :x: | :x: |
@@ -819,6 +822,7 @@
 | [9a1a9aca](https://github.com/openshift-service-mesh/istio/commit/9a1a9acab171a8fe7da1bedabb58860670c22aff) | Resolve InferencePool endpoint pickers per backendRef ([#61601](https://github.com/openshift-service-mesh/istio/issues/61601)) ([#983](https://github.com/openshift-service-mesh/istio/issues/983)) |  |  | :x: |  | 2026-09-25 15:59:55 -0400 | Cameron Garrison |
 | [ac89c468](https://github.com/openshift-service-mesh/istio/commit/ac89c468bcc257ec2562e3541d54217a897fcb63) | Pin sail-operator converter branch to release-1.28 ([#1033](https://github.com/openshift-service-mesh/istio/issues/1033)) |  |  | :white_check_mark: |  | 2026-11-12 13:47:53 +0100 | Matej Kralik |
 | [81749483](https://github.com/openshift-service-mesh/istio/commit/81749483455e06344d991bea9ad3a7fc1b2f9084) | gateway: don't drop config when istio.io/rev label changes ([#1067](https://github.com/openshift-service-mesh/istio/issues/1067)) |  |  | :x: |  | 2026-11-25 21:09:47 +0100 | Filip Brychta |
+| [b2e1f4da](https://github.com/openshift-service-mesh/istio/commit/b2e1f4da08fca9ff1e89e32d34145e1ca8502707) | [release-1.28] Bump Go to 1.26.9 and golang.org/x/net to v0.62.0 (CVE-2026-78660, CVE-2026-78661) ([#1107](https://github.com/openshift-service-mesh/istio/issues/1107)) |  |  | :x: |  | 2026-12-04 14:58:35 +0100 | Matej Kralik |
 ## release-1.27 branch
 | Commit SHA | Title | Upstream PR | Pending Sync | Permanent | Comment | Date | Author |
 | --- | --- | --- | --- | --- | --- | --- |--- |
@@ -914,6 +918,7 @@
 | [9cd0d1e0](https://github.com/openshift-service-mesh/istio/commit/9cd0d1e0426a254c0918eb07d53a9c9ac531a901) | Skip auto-http flaky test till upstream issue resolved ([#961](https://github.com/openshift-service-mesh/istio/issues/961)) |  |  | :white_check_mark: |  | 2026-09-21 20:53:51 +0200 | OpenShift Cherrypick Robot |
 | [ea565e81](https://github.com/openshift-service-mesh/istio/commit/ea565e815e9cd592441390863b60ae9bb27c46a7) | Pin sail-operator converter branch to release-1.28 ([#1034](https://github.com/openshift-service-mesh/istio/issues/1034)) |  |  | :white_check_mark: |  | 2026-11-12 13:16:18 +0100 | Matej Kralik |
 | [ad3a8b07](https://github.com/openshift-service-mesh/istio/commit/ad3a8b07ede6b8b0a47c5b31b090b88eb632e704) | gateway: don't drop config when istio.io/rev label changes ([#1068](https://github.com/openshift-service-mesh/istio/issues/1068)) |  |  | :x: |  | 2026-11-25 21:09:48 +0100 | Filip Brychta |
+| [456fec62](https://github.com/openshift-service-mesh/istio/commit/456fec62529540f5ac4806db73507c16e065b35a) | [release-1.27] Bump Go to 1.26.9 and golang.org/x/net to v0.62.0 (CVE-2026-78660, CVE-2026-78661) ([#1106](https://github.com/openshift-service-mesh/istio/issues/1106)) |  |  | :x: |  | 2026-12-04 14:58:35 +0100 | Matej Kralik |
 ## release-1.26 branch
 | Commit SHA | Title | Upstream PR | Pending Sync | Permanent | Comment | Date | Author |
 | --- | --- | --- | --- | --- | --- | --- |--- |
@@ -994,6 +999,7 @@
 | [8172945c](https://github.com/openshift-service-mesh/istio/commit/8172945c4fd0ea80a41b881b12b4c65023f95d61) | bump istio.deps ([#212](https://github.com/openshift-service-mesh/istio/issues/212)) |  |  | :x: |  | 2026-08-21 09:48:18 -0600 | Prabhjot Singh |
 | [db8b9e53](https://github.com/openshift-service-mesh/istio/commit/db8b9e53e8897459c5a309148a61d3166128e185) | Skip auto-http flaky test till upstream issue resolved ([#960](https://github.com/openshift-service-mesh/istio/issues/960)) |  |  | :white_check_mark: |  | 2026-09-18 16:50:52 +0200 | OpenShift Cherrypick Robot |
 | [c0e8424b](https://github.com/openshift-service-mesh/istio/commit/c0e8424beae36b2d15e1b3e1213d41ead5d0ce11) | Pin sail-operator converter branch to release-1.28 ([#1035](https://github.com/openshift-service-mesh/istio/issues/1035)) |  |  | :white_check_mark: |  | 2026-11-12 13:16:18 +0100 | Matej Kralik |
+| [38a2fe15](https://github.com/openshift-service-mesh/istio/commit/38a2fe153949e3c1ddad96fe35a6458a707dbdca) | [release-1.26] Bump Go to 1.26.9 and golang.org/x/net to v0.62.0 (CVE-2026-78660, CVE-2026-78661) ([#1105](https://github.com/openshift-service-mesh/istio/issues/1105)) |  |  | :x: |  | 2026-12-04 14:58:36 +0100 | Matej Kralik |
 ## release-1.24 branch
 | Commit SHA | Title | Upstream PR | Pending Sync | Permanent | Comment | Date | Author |
 | --- | --- | --- | --- | --- | --- | --- |--- |
