@@ -10,7 +10,7 @@ export LC_ALL=C
 UPSTREAM_CLONE_URL=${UPSTREAM_CLONE_URL:-https://github.com/istio/istio.git}
 DOWNSTREAM_CLONE_URL=${DOWNSTREAM_CLONE_URL:-https://github.com/openshift-service-mesh/istio.git}
 REPO=$(basename "${UPSTREAM_CLONE_URL}" .git)
-BRANCHES=${BRANCHES:-master release-1.31 release-1.30 release-1.28 release-1.27 release-1.26 release-1.24}
+BRANCHES=${BRANCHES:-master release-1.32 release-1.31 release-1.30 release-1.28 release-1.27 release-1.26 release-1.24}
 
 # base URLs for markdown rendering
 COMMIT_BASE_URL=https://github.com/openshift-service-mesh/istio/commit/
@@ -77,6 +77,7 @@ function renderMarkdownTableFromYAML() {
   echo "| Commit SHA | Title | Upstream PR | Pending Sync | Permanent | Comment | Date | Author |"
   echo "| --- | --- | --- | --- | --- | --- | --- |--- |"
   commit_data=$(yq e '.commits[] | select(.hide != true) | [.sha, .title, (.upstreamPR // "null"), (.isPendingUpstreamSync // "null"), (.isPermanent // "false"), (.comment // "null"), .date, .author] | @tsv' ${yaml_file})
+  [[ -z "${commit_data}" ]] && return
   while IFS=$'\t' read -r sha title upstreamPR isPendingUpstreamSync isPermanent comment date author _; do
     if [[ "${isPermanent}" == "true" ]]; then
       isPermanent=":white_check_mark:"
