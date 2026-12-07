@@ -77,6 +77,7 @@ function renderMarkdownTableFromYAML() {
   echo "| Commit SHA | Title | Upstream PR | Pending Sync | Permanent | Comment | Date | Author |"
   echo "| --- | --- | --- | --- | --- | --- | --- |--- |"
   commit_data=$(yq e '.commits[] | select(.hide != true) | [.sha, .title, (.upstreamPR // "null"), (.isPendingUpstreamSync // "null"), (.isPermanent // "false"), (.comment // "null"), .date, .author] | @tsv' ${yaml_file})
+  [[ -z "${commit_data}" ]] && return
   while IFS=$'\t' read -r sha title upstreamPR isPendingUpstreamSync isPermanent comment date author _; do
     if [[ "${isPermanent}" == "true" ]]; then
       isPermanent=":white_check_mark:"
