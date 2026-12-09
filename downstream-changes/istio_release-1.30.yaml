@@ -691,3 +691,15 @@ commits:
     date: 2026-12-03 05:30:17 +0000
     found: true
     hide: true
+  - sha: 6c105af65dbab78b33443a74bc09e37a087809ef
+    title: '[release-1.30] Automator: Update proxy (#1117)'
+    author: openshift-service-mesh-bot
+    date: 2026-12-08 11:08:37 +0100
+    found: true
+    hide: true
+  - sha: f963882fe05c9d589615101b566cf494033ac303
+    title: '[release-1.30] Automator: Update ztunnel (#1119)'
+    author: openshift-service-mesh-bot
+    date: 2026-12-08 05:35:58 +0000
+    found: true
+    hide: true
