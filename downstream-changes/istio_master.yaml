@@ -1150,3 +1150,9 @@ commits:
     date: 2026-11-11 19:04:02 +0200
     found: true
     isPermanent: false
+  - sha: aef17c0029b3a3500d8358f7d33fd9bad66b36f3
+    title: Disable unsupported security test (#1125)
+    author: Maxim Babushkin
+    date: 2026-12-09 17:01:36 +0200
+    found: true
+    isPermanent: true

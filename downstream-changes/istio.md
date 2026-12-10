@@ -2,6 +2,8 @@
 ## Overview
 | Title | master | release-1.31 | release-1.30 | release-1.28 | release-1.27 | release-1.26 | release-1.24 |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Disable unsupported security test ([#1127](https://github.com/openshift-service-mesh/istio/issues/1127)) | :x: | :white_check_mark: | :x: | :x: | :x: | :x: | :x: |
+| Disable unsupported security test ([#1128](https://github.com/openshift-service-mesh/istio/issues/1128)) | :x: | :warning: | :white_check_mark: | :x: | :x: | :x: | :x: |
 | [release-1.26] Bump Go to 1.26.9 and golang.org/x/net to v0.62.0 (CVE-2026-78660, CVE-2026-78661) ([#1105](https://github.com/openshift-service-mesh/istio/issues/1105)) | :x: | :x: | :x: | :x: | :x: | :white_check_mark: | :x: |
 | [release-1.28] Bump Go to 1.26.9 and golang.org/x/net to v0.62.0 (CVE-2026-78660, CVE-2026-78661) ([#1107](https://github.com/openshift-service-mesh/istio/issues/1107)) | :x: | :x: | :x: | :white_check_mark: | :x: | :x: | :x: |
 | [release-1.27] Bump Go to 1.26.9 and golang.org/x/net to v0.62.0 (CVE-2026-78660, CVE-2026-78661) ([#1106](https://github.com/openshift-service-mesh/istio/issues/1106)) | :x: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -538,6 +540,7 @@
 | [0009c400](https://github.com/openshift-service-mesh/istio/commit/0009c400195e27bb51939014dc3b964e9f0b25da) | Disable pilot TestConnectionSettings/gateway_xds test ([#1022](https://github.com/openshift-service-mesh/istio/issues/1022)) |  |  | :white_check_mark: |  | 2026-11-06 07:14:38 +0200 | Maxim Babushkin |
 | [b0f44c34](https://github.com/openshift-service-mesh/istio/commit/b0f44c34fd9aebd05fead432e6ae168cbdda6f6e) | Skip failed multicluster ambient tests ([#1020](https://github.com/openshift-service-mesh/istio/issues/1020)) |  |  | :white_check_mark: |  | 2026-11-09 18:08:13 +0200 | Maxim Babushkin |
 | [9d4c46c4](https://github.com/openshift-service-mesh/istio/commit/9d4c46c4f36f066267b48f47fd27fb0653ca27e5) | Update ci build image ([#1031](https://github.com/openshift-service-mesh/istio/issues/1031)) |  |  | :x: |  | 2026-11-11 19:04:02 +0200 | Maxim Babushkin |
+| [aef17c00](https://github.com/openshift-service-mesh/istio/commit/aef17c0029b3a3500d8358f7d33fd9bad66b36f3) | Disable unsupported security test ([#1125](https://github.com/openshift-service-mesh/istio/issues/1125)) |  |  | :white_check_mark: |  | 2026-12-09 17:01:36 +0200 | Maxim Babushkin |
 ## release-1.31 branch
 | Commit SHA | Title | Upstream PR | Pending Sync | Permanent | Comment | Date | Author |
 | --- | --- | --- | --- | --- | --- | --- |--- |
@@ -619,6 +622,7 @@
 | [5db70944](https://github.com/openshift-service-mesh/istio/commit/5db709449136c675684df0a0a6ed918ed674f346) | Manual bump 1.31 ([#62621](https://github.com/openshift-service-mesh/istio/issues/62621)) |  |  | :x: |  | 2026-11-04 12:51:26 +0100 | Francisco Herrera |
 | [86c47f40](https://github.com/openshift-service-mesh/istio/commit/86c47f404ccb6d22575eb5cddd37824dd4d86daa) | Update the release note ([#1037](https://github.com/openshift-service-mesh/istio/issues/1037)) |  |  | :x: |  | 2026-11-03 17:19:33 +0000 | calikonur |
 | [7bc0eb20](https://github.com/openshift-service-mesh/istio/commit/7bc0eb20bc839d467968b426d73e42dd7addaba3) | fix mTLS bypass in ambient mode that discards mesh-wide strictness ([#1037](https://github.com/openshift-service-mesh/istio/issues/1037)) |  |  | :x: |  | 2026-10-16 19:20:08 +0200 | Onur Calik |
+| [057fab5a](https://github.com/openshift-service-mesh/istio/commit/057fab5aa9971ec05bf3de8064038f33d1e2b187) | Disable unsupported security test ([#1127](https://github.com/openshift-service-mesh/istio/issues/1127)) |  |  | :white_check_mark: |  | 2026-12-09 16:12:58 -0500 | OpenShift Cherrypick Robot |
 ## release-1.30 branch
 | Commit SHA | Title | Upstream PR | Pending Sync | Permanent | Comment | Date | Author |
 | --- | --- | --- | --- | --- | --- | --- |--- |
@@ -711,6 +715,7 @@
 | [86660fdf](https://github.com/openshift-service-mesh/istio/commit/86660fdfa037ccadcc9341299e5d66574ec3eec7) | [release-1.30] make authz authority and host header matching case-insensitive- [#269](https://github.com/openshift-service-mesh/istio/issues/269) ([#280](https://github.com/openshift-service-mesh/istio/issues/280)) |  |  | :x: |  | 2026-11-06 04:22:48 +0100 | Francisco Herrera |
 | [33369baf](https://github.com/openshift-service-mesh/istio/commit/33369baf78eb3219f712fe48e8074f90d51f0202) | [release-1.30] fix mTLS bypass in ambient mode that discards mesh-wide strictness- [#263](https://github.com/openshift-service-mesh/istio/issues/263) ([#278](https://github.com/openshift-service-mesh/istio/issues/278)) |  |  | :x: |  | 2026-11-06 00:34:47 +0100 | Francisco Herrera |
 | [2c421b93](https://github.com/openshift-service-mesh/istio/commit/2c421b93f73e4c4dad2257ef012b0eb8096ec3cd) | [release-1.30]fix(istio-iptables): route pure SYN packets to ISTIO_TPROXY before conntrack ESTABLISHED check- [#271](https://github.com/openshift-service-mesh/istio/issues/271) ([#282](https://github.com/openshift-service-mesh/istio/issues/282)) |  |  | :x: |  | 2026-11-05 21:46:49 +0100 | Francisco Herrera |
+| [c73c8b4b](https://github.com/openshift-service-mesh/istio/commit/c73c8b4b3f40150c80483e090bcfcf7a6e9d74e9) | Disable unsupported security test ([#1128](https://github.com/openshift-service-mesh/istio/issues/1128)) |  |  | :white_check_mark: |  | 2026-12-09 14:58:25 -0500 | OpenShift Cherrypick Robot |
 ## release-1.28 branch
 | Commit SHA | Title | Upstream PR | Pending Sync | Permanent | Comment | Date | Author |
 | --- | --- | --- | --- | --- | --- | --- |--- |

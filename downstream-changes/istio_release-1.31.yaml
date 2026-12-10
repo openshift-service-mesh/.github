@@ -533,3 +533,9 @@ commits:
     date: 2026-12-03 09:32:08 +0000
     found: true
     hide: true
+  - sha: 057fab5aa9971ec05bf3de8064038f33d1e2b187
+    title: Disable unsupported security test (#1127)
+    author: OpenShift Cherrypick Robot
+    date: 2026-12-09 16:12:58 -0500
+    found: true
+    isPermanent: true

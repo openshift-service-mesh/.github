@@ -703,3 +703,15 @@ commits:
     date: 2026-12-08 05:35:58 +0000
     found: true
     hide: true
+  - sha: c73c8b4b3f40150c80483e090bcfcf7a6e9d74e9
+    title: Disable unsupported security test (#1128)
+    author: OpenShift Cherrypick Robot
+    date: 2026-12-09 14:58:25 -0500
+    found: true
+    isPermanent: true
+  - sha: 777ce5fa62e91f0bd03d7d3733b99570435102a1
+    title: '[release-1.30] Automator: Update ztunnel (#1124)'
+    author: openshift-service-mesh-bot
+    date: 2026-12-09 05:39:39 +0000
+    found: true
+    hide: true
