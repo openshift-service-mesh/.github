@@ -541,6 +541,7 @@
 | [b0f44c34](https://github.com/openshift-service-mesh/istio/commit/b0f44c34fd9aebd05fead432e6ae168cbdda6f6e) | Skip failed multicluster ambient tests ([#1020](https://github.com/openshift-service-mesh/istio/issues/1020)) |  |  | :white_check_mark: |  | 2026-11-09 18:08:13 +0200 | Maxim Babushkin |
 | [9d4c46c4](https://github.com/openshift-service-mesh/istio/commit/9d4c46c4f36f066267b48f47fd27fb0653ca27e5) | Update ci build image ([#1031](https://github.com/openshift-service-mesh/istio/issues/1031)) |  |  | :x: |  | 2026-11-11 19:04:02 +0200 | Maxim Babushkin |
 | [aef17c00](https://github.com/openshift-service-mesh/istio/commit/aef17c0029b3a3500d8358f7d33fd9bad66b36f3) | Disable unsupported security test ([#1125](https://github.com/openshift-service-mesh/istio/issues/1125)) |  |  | :white_check_mark: |  | 2026-12-09 17:01:36 +0200 | Maxim Babushkin |
+| [8577cfcc](https://github.com/openshift-service-mesh/istio/commit/8577cfcca3cfa9097dcd764a4c322f78eee4fc25) | S390x/PPC - Fix external IP allocation for ingressgateway LoadBalancer using MetalLB ([#1108](https://github.com/openshift-service-mesh/istio/issues/1108)) |  |  | :white_check_mark: |  | 2026-12-10 21:28:01 +0530 | Surender Yadav |
 ## release-1.31 branch
 | Commit SHA | Title | Upstream PR | Pending Sync | Permanent | Comment | Date | Author |
 | --- | --- | --- | --- | --- | --- | --- |--- |

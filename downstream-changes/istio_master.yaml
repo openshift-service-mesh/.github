@@ -1156,3 +1156,9 @@ commits:
     date: 2026-12-09 17:01:36 +0200
     found: true
     isPermanent: true
+  - sha: 8577cfcca3cfa9097dcd764a4c322f78eee4fc25
+    title: S390x/PPC - Fix external IP allocation for ingressgateway LoadBalancer using MetalLB (#1108)
+    author: Surender Yadav
+    date: 2026-12-10 21:28:01 +0530
+    found: true
+    isPermanent: true
