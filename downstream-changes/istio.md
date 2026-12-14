@@ -2,6 +2,7 @@
 ## Overview
 | Title | master | release-1.31 | release-1.30 | release-1.28 | release-1.27 | release-1.26 | release-1.24 |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| [release-1.31] S390x/PPC - Fix external IP allocation for ingressgateway LoadBalancer using MetalLB ([#1135](https://github.com/openshift-service-mesh/istio/issues/1135)) | :x: | :white_check_mark: | :x: | :x: | :x: | :x: | :x: |
 | Disable unsupported security test ([#1127](https://github.com/openshift-service-mesh/istio/issues/1127)) | :x: | :white_check_mark: | :x: | :x: | :x: | :x: | :x: |
 | Disable unsupported security test ([#1128](https://github.com/openshift-service-mesh/istio/issues/1128)) | :x: | :warning: | :white_check_mark: | :x: | :x: | :x: | :x: |
 | [release-1.26] Bump Go to 1.26.9 and golang.org/x/net to v0.62.0 (CVE-2026-78660, CVE-2026-78661) ([#1105](https://github.com/openshift-service-mesh/istio/issues/1105)) | :x: | :x: | :x: | :x: | :x: | :white_check_mark: | :x: |
@@ -624,6 +625,7 @@
 | [86c47f40](https://github.com/openshift-service-mesh/istio/commit/86c47f404ccb6d22575eb5cddd37824dd4d86daa) | Update the release note ([#1037](https://github.com/openshift-service-mesh/istio/issues/1037)) |  |  | :x: |  | 2026-11-03 17:19:33 +0000 | calikonur |
 | [7bc0eb20](https://github.com/openshift-service-mesh/istio/commit/7bc0eb20bc839d467968b426d73e42dd7addaba3) | fix mTLS bypass in ambient mode that discards mesh-wide strictness ([#1037](https://github.com/openshift-service-mesh/istio/issues/1037)) |  |  | :x: |  | 2026-10-16 19:20:08 +0200 | Onur Calik |
 | [057fab5a](https://github.com/openshift-service-mesh/istio/commit/057fab5aa9971ec05bf3de8064038f33d1e2b187) | Disable unsupported security test ([#1127](https://github.com/openshift-service-mesh/istio/issues/1127)) |  |  | :white_check_mark: |  | 2026-12-09 16:12:58 -0500 | OpenShift Cherrypick Robot |
+| [2437fccb](https://github.com/openshift-service-mesh/istio/commit/2437fccbf74819f64970f388e807bfa980b50c68) | [release-1.31] S390x/PPC - Fix external IP allocation for ingressgateway LoadBalancer using MetalLB ([#1135](https://github.com/openshift-service-mesh/istio/issues/1135)) |  |  | :white_check_mark: |  | 2026-12-13 17:05:29 -0500 | OpenShift Cherrypick Robot |
 ## release-1.30 branch
 | Commit SHA | Title | Upstream PR | Pending Sync | Permanent | Comment | Date | Author |
 | --- | --- | --- | --- | --- | --- | --- |--- |

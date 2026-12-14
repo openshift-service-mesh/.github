@@ -539,3 +539,9 @@ commits:
     date: 2026-12-09 16:12:58 -0500
     found: true
     isPermanent: true
+  - sha: 2437fccbf74819f64970f388e807bfa980b50c68
+    title: '[release-1.31] S390x/PPC - Fix external IP allocation for ingressgateway LoadBalancer using MetalLB (#1135)'
+    author: OpenShift Cherrypick Robot
+    date: 2026-12-13 17:05:29 -0500
+    found: true
+    isPermanent: true
