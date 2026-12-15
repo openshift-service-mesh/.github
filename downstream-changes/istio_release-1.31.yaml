@@ -545,3 +545,9 @@ commits:
     date: 2026-12-13 17:05:29 -0500
     found: true
     isPermanent: true
+  - sha: 2c517b339e8da59c20bc1491b6a6920d99c4ed05
+    title: '[release-1.31] Automator: Update proxy (#1126)'
+    author: openshift-service-mesh-bot
+    date: 2026-12-14 01:50:09 +0100
+    found: true
+    hide: true
