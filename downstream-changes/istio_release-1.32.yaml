@@ -1,1 +1,19 @@
-commits: []
+commits:
+  - sha: 535db70eefeb8cf739a7def1251272f031a5bd82
+    title: Cherry-pick downstream changes to release-1.32 (#1120)
+    author: Mayleigh Tjapkes
+    date: 2026-12-16 04:33:22 -0500
+    found: true
+    isPermanent: false
+  - sha: ffa1e3ca6e7cb8490253973b455d3e607a5d636f
+    title: '[release-1.32] Automator: Update ztunnel (#1148)'
+    author: openshift-service-mesh-bot
+    date: 2026-12-16 05:33:19 +0000
+    found: true
+    hide: true
+  - sha: 601625796362016825452e9681b1d2042a033623
+    title: '[release-1.32] Automator: Update ztunnel (#1147)'
+    author: openshift-service-mesh-bot
+    date: 2026-12-15 05:42:17 +0000
+    found: true
+    hide: true

@@ -2,6 +2,7 @@
 ## Overview
 | Title | master | release-1.32 | release-1.31 | release-1.30 | release-1.28 | release-1.27 | release-1.26 | release-1.24 |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Cherry-pick downstream changes to release-1.32 ([#1120](https://github.com/openshift-service-mesh/istio/issues/1120)) | :x: | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | [release-1.31] S390x/PPC - Fix external IP allocation for ingressgateway LoadBalancer using MetalLB ([#1135](https://github.com/openshift-service-mesh/istio/issues/1135)) | :x: | :warning: | :white_check_mark: | :x: | :x: | :x: | :x: | :x: |
 | Disable unsupported security test ([#1127](https://github.com/openshift-service-mesh/istio/issues/1127)) | :x: | :warning: | :white_check_mark: | :x: | :x: | :x: | :x: | :x: |
 | Disable unsupported security test ([#1128](https://github.com/openshift-service-mesh/istio/issues/1128)) | :x: | :warning: | :warning: | :white_check_mark: | :x: | :x: | :x: | :x: |
@@ -546,6 +547,7 @@
 ## release-1.32 branch
 | Commit SHA | Title | Upstream PR | Pending Sync | Permanent | Comment | Date | Author |
 | --- | --- | --- | --- | --- | --- | --- |--- |
+| [535db70e](https://github.com/openshift-service-mesh/istio/commit/535db70eefeb8cf739a7def1251272f031a5bd82) | Cherry-pick downstream changes to release-1.32 ([#1120](https://github.com/openshift-service-mesh/istio/issues/1120)) |  |  | :x: |  | 2026-12-16 04:33:22 -0500 | Mayleigh Tjapkes |
 ## release-1.31 branch
 | Commit SHA | Title | Upstream PR | Pending Sync | Permanent | Comment | Date | Author |
 | --- | --- | --- | --- | --- | --- | --- |--- |
