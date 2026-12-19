@@ -2,6 +2,7 @@
 ## Overview
 | Title | master | release-1.32 | release-1.31 | release-1.30 | release-1.28 | release-1.27 | release-1.26 | release-1.24 |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Fixing metallb setup config ([#1157](https://github.com/openshift-service-mesh/istio/issues/1157)) | :x: | :x: | :x: | :white_check_mark: | :x: | :x: | :x: | :x: |
 | Cherry-pick downstream changes to release-1.32 ([#1120](https://github.com/openshift-service-mesh/istio/issues/1120)) | :x: | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | [release-1.31] S390x/PPC - Fix external IP allocation for ingressgateway LoadBalancer using MetalLB ([#1135](https://github.com/openshift-service-mesh/istio/issues/1135)) | :x: | :warning: | :white_check_mark: | :x: | :x: | :x: | :x: | :x: |
 | Disable unsupported security test ([#1127](https://github.com/openshift-service-mesh/istio/issues/1127)) | :x: | :warning: | :white_check_mark: | :x: | :x: | :x: | :x: | :x: |
@@ -59,7 +60,7 @@
 | Update midstream proxy ([#928](https://github.com/openshift-service-mesh/istio/issues/928)) | :x: | :x: | :x: | :x: | :x: | :x: | :white_check_mark: | :x: |
 | deps: bump proxy/ztunnel SHAs and add agentgateway v1.5.0 ([#915](https://github.com/openshift-service-mesh/istio/issues/915)) | :x: | :warning: | :white_check_mark: | :x: | :x: | :x: | :x: | :x: |
 | fix(prow): update gateway conformance patch for 1.31 ConformanceOptions ([#915](https://github.com/openshift-service-mesh/istio/issues/915)) | :x: | :warning: | :white_check_mark: | :x: | :x: | :x: | :x: | :x: |
-| fix(proxy): remove duplicated libssl/libcrypto symlink RUN block ([#915](https://github.com/openshift-service-mesh/istio/issues/915)) | :x: | :warning: | :white_check_mark: | :x: | :x: | :x: | :x: | :x: |
+| fix(proxy): remove duplicated libssl/libcrypto symlink RUN block | :x: | :warning: | :white_check_mark: | :x: | :x: | :x: | :x: | :x: |
 | fix(lint): repair reintroduced shellcheck + unparam lint failures ([#915](https://github.com/openshift-service-mesh/istio/issues/915)) | :x: | :warning: | :white_check_mark: | :x: | :x: | :x: | :x: | :x: |
 | style: gofmt trafficextension_wasm_test.go files ([#915](https://github.com/openshift-service-mesh/istio/issues/915)) | :x: | :warning: | :white_check_mark: | :x: | :x: | :x: | :x: | :x: |
 | fix(ambient): repair botched merge in TestZtunnelSecureMetrics ([#915](https://github.com/openshift-service-mesh/istio/issues/915)) | :x: | :warning: | :white_check_mark: | :x: | :x: | :x: | :x: | :x: |
@@ -558,7 +559,7 @@
 | [9498ab0f](https://github.com/openshift-service-mesh/istio/commit/9498ab0fb59fdc6acebbde3e802a2e600589f83c) | test(pqc): re-remove hardcoded sail-dev echo image ([#915](https://github.com/openshift-service-mesh/istio/issues/915)) |  |  | :white_check_mark: |  | 2026-09-02 09:35:51 +0200 | bmangoen |
 | [03704e4c](https://github.com/openshift-service-mesh/istio/commit/03704e4c7a77136be96de1ab48bcdfeae22f89b4) | deps: bump proxy/ztunnel SHAs and add agentgateway v1.5.0 ([#915](https://github.com/openshift-service-mesh/istio/issues/915)) |  |  | :white_check_mark: |  | 2026-09-01 01:46:21 +0200 | bmangoen |
 | [39a8b61d](https://github.com/openshift-service-mesh/istio/commit/39a8b61d6cba14125b0412361f8d659f8f1e1d99) | fix(prow): update gateway conformance patch for 1.31 ConformanceOptions ([#915](https://github.com/openshift-service-mesh/istio/issues/915)) |  |  | :white_check_mark: |  | 2026-09-01 01:43:06 +0200 | bmangoen |
-| [ecaf2f84](https://github.com/openshift-service-mesh/istio/commit/ecaf2f84f8960fd60408076c5b3589f1293dc348) | fix(proxy): remove duplicated libssl/libcrypto symlink RUN block ([#915](https://github.com/openshift-service-mesh/istio/issues/915)) |  |  | :white_check_mark: |  | 2026-08-31 09:34:29 +0200 | bmangoen |
+| [ecaf2f84](https://github.com/openshift-service-mesh/istio/commit/ecaf2f84f8960fd60408076c5b3589f1293dc348) | fix(proxy): remove duplicated libssl/libcrypto symlink RUN block |  |  | :white_check_mark: |  | 2026-08-31 09:34:29 +0200 | bmangoen |
 | [8f241d0a](https://github.com/openshift-service-mesh/istio/commit/8f241d0ac14ed231b41b31e09deb9e0e81e45b9a) | fix(lint): repair reintroduced shellcheck + unparam lint failures ([#915](https://github.com/openshift-service-mesh/istio/issues/915)) |  |  | :white_check_mark: |  | 2026-08-27 22:38:58 +0200 | bmangoen |
 | [850c76f1](https://github.com/openshift-service-mesh/istio/commit/850c76f18300c368b1fbacf454a1404e289189a8) | style: gofmt trafficextension_wasm_test.go files ([#915](https://github.com/openshift-service-mesh/istio/issues/915)) |  |  | :white_check_mark: |  | 2026-08-27 21:14:04 +0200 | bmangoen |
 | [8a0f00b8](https://github.com/openshift-service-mesh/istio/commit/8a0f00b8b6f174c89b38751660a61b1521d421de) | fix(ambient): repair botched merge in TestZtunnelSecureMetrics ([#915](https://github.com/openshift-service-mesh/istio/issues/915)) |  |  | :white_check_mark: |  | 2026-08-27 21:12:22 +0200 | bmangoen |
@@ -724,6 +725,7 @@
 | [33369baf](https://github.com/openshift-service-mesh/istio/commit/33369baf78eb3219f712fe48e8074f90d51f0202) | [release-1.30] fix mTLS bypass in ambient mode that discards mesh-wide strictness- [#263](https://github.com/openshift-service-mesh/istio/issues/263) ([#278](https://github.com/openshift-service-mesh/istio/issues/278)) |  |  | :x: |  | 2026-11-06 00:34:47 +0100 | Francisco Herrera |
 | [2c421b93](https://github.com/openshift-service-mesh/istio/commit/2c421b93f73e4c4dad2257ef012b0eb8096ec3cd) | [release-1.30]fix(istio-iptables): route pure SYN packets to ISTIO_TPROXY before conntrack ESTABLISHED check- [#271](https://github.com/openshift-service-mesh/istio/issues/271) ([#282](https://github.com/openshift-service-mesh/istio/issues/282)) |  |  | :x: |  | 2026-11-05 21:46:49 +0100 | Francisco Herrera |
 | [c73c8b4b](https://github.com/openshift-service-mesh/istio/commit/c73c8b4b3f40150c80483e090bcfcf7a6e9d74e9) | Disable unsupported security test ([#1128](https://github.com/openshift-service-mesh/istio/issues/1128)) |  |  | :white_check_mark: |  | 2026-12-09 14:58:25 -0500 | OpenShift Cherrypick Robot |
+| [70e28634](https://github.com/openshift-service-mesh/istio/commit/70e28634429ce45eb4d338d1bf233e9bbc2eb572) | " Fixing metallb setup config ([#1157](https://github.com/openshift-service-mesh/istio/issues/1157))" |  |  | :x: |  | 2026-12-18 18:13:12 +0530 | Surender Yadav |
 ## release-1.28 branch
 | Commit SHA | Title | Upstream PR | Pending Sync | Permanent | Comment | Date | Author |
 | --- | --- | --- | --- | --- | --- | --- |--- |

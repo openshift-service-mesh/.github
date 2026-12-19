@@ -727,3 +727,8 @@ commits:
     date: 2026-12-13 14:57:39 +0100
     found: true
     hide: true
+  - sha: 70e28634429ce45eb4d338d1bf233e9bbc2eb572
+    title: ' Fixing metallb setup config (#1157)'
+    author: Surender Yadav
+    date: 2026-12-18 18:13:12 +0530
+    found: true

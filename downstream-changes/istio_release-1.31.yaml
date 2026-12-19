@@ -42,7 +42,7 @@ commits:
     found: true
     isPermanent: true
   - sha: ecaf2f84f8960fd60408076c5b3589f1293dc348
-    title: 'fix(proxy): remove duplicated libssl/libcrypto symlink RUN block (#915)'
+    title: 'fix(proxy): remove duplicated libssl/libcrypto symlink RUN block'
     author: bmangoen
     date: 2026-08-31 09:34:29 +0200
     found: true
