@@ -111,7 +111,7 @@ commits:
     date: 2025-05-05 20:18:37 +0200
     found: true
   - sha: eba138a0933ee85a64458b6f9c4756620fa6b787
-    title: fix for release directory structure to patch config (#480)
+    title: fix for release directory structure to patch config
     author: ctartici
     date: 2025-05-05 13:54:29 +0200
     found: true
