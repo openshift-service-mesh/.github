@@ -17,3 +17,9 @@ commits:
     date: 2026-12-15 05:42:17 +0000
     found: true
     hide: true
+  - sha: 85bd34cfbf2eebdb6b48a96fbbbee9de59ca53f0
+    title: Add Sail config for telemetry policy DynamicDNS test (#818) (#1165)
+    author: Maxim Babushkin
+    date: 2026-12-23 11:57:26 +0200
+    found: true
+    isPermanent: true

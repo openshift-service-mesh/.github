@@ -551,3 +551,14 @@ commits:
     date: 2026-12-14 01:50:09 +0100
     found: true
     hide: true
+  - sha: 11dd297d5562abdd55efb663f09274f573f04662
+    title: Add Sail config for telemetry policy DynamicDNS test (#818) (#1164)
+    author: Maxim Babushkin
+    date: 2026-12-23 15:37:26 +0200
+    found: true
+    isPermanent: true
+  - sha: 60655753ebb4aa4f69cb0333c85f9ed44f4db379
+    title: 'OSSM-12582: revert revision status filtering (#1163)'
+    author: Maxim Babushkin
+    date: 2026-12-21 18:24:51 +0200
+    found: true

@@ -2,6 +2,9 @@
 ## Overview
 | Title | master | release-1.32 | release-1.31 | release-1.30 | release-1.28 | release-1.27 | release-1.26 | release-1.24 |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Add Sail config for telemetry policy DynamicDNS test ([#818](https://github.com/openshift-service-mesh/istio/issues/818)) ([#1164](https://github.com/openshift-service-mesh/istio/issues/1164)) | :x: | :warning: | :white_check_mark: | :x: | :x: | :x: | :x: | :x: |
+| Add Sail config for telemetry policy DynamicDNS test ([#818](https://github.com/openshift-service-mesh/istio/issues/818)) ([#1165](https://github.com/openshift-service-mesh/istio/issues/1165)) | :x: | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
+| [OSSM-12582](https://issues.redhat.com/browse/OSSM-12582): revert revision status filtering ([#1163](https://github.com/openshift-service-mesh/istio/issues/1163)) | :x: | :x: | :white_check_mark: | :x: | :x: | :x: | :x: | :x: |
 | Fixing metallb setup config ([#1157](https://github.com/openshift-service-mesh/istio/issues/1157)) | :x: | :x: | :x: | :white_check_mark: | :x: | :x: | :x: | :x: |
 | Cherry-pick downstream changes to release-1.32 ([#1120](https://github.com/openshift-service-mesh/istio/issues/1120)) | :x: | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | [release-1.31] S390x/PPC - Fix external IP allocation for ingressgateway LoadBalancer using MetalLB ([#1135](https://github.com/openshift-service-mesh/istio/issues/1135)) | :x: | :warning: | :white_check_mark: | :x: | :x: | :x: | :x: | :x: |
@@ -549,6 +552,7 @@
 | Commit SHA | Title | Upstream PR | Pending Sync | Permanent | Comment | Date | Author |
 | --- | --- | --- | --- | --- | --- | --- |--- |
 | [535db70e](https://github.com/openshift-service-mesh/istio/commit/535db70eefeb8cf739a7def1251272f031a5bd82) | Cherry-pick downstream changes to release-1.32 ([#1120](https://github.com/openshift-service-mesh/istio/issues/1120)) |  |  | :x: |  | 2026-12-16 04:33:22 -0500 | Mayleigh Tjapkes |
+| [85bd34cf](https://github.com/openshift-service-mesh/istio/commit/85bd34cfbf2eebdb6b48a96fbbbee9de59ca53f0) | Add Sail config for telemetry policy DynamicDNS test ([#818](https://github.com/openshift-service-mesh/istio/issues/818)) ([#1165](https://github.com/openshift-service-mesh/istio/issues/1165)) |  |  | :white_check_mark: |  | 2026-12-23 11:57:26 +0200 | Maxim Babushkin |
 ## release-1.31 branch
 | Commit SHA | Title | Upstream PR | Pending Sync | Permanent | Comment | Date | Author |
 | --- | --- | --- | --- | --- | --- | --- |--- |
@@ -632,6 +636,8 @@
 | [7bc0eb20](https://github.com/openshift-service-mesh/istio/commit/7bc0eb20bc839d467968b426d73e42dd7addaba3) | fix mTLS bypass in ambient mode that discards mesh-wide strictness ([#1037](https://github.com/openshift-service-mesh/istio/issues/1037)) |  |  | :x: |  | 2026-10-16 19:20:08 +0200 | Onur Calik |
 | [057fab5a](https://github.com/openshift-service-mesh/istio/commit/057fab5aa9971ec05bf3de8064038f33d1e2b187) | Disable unsupported security test ([#1127](https://github.com/openshift-service-mesh/istio/issues/1127)) |  |  | :white_check_mark: |  | 2026-12-09 16:12:58 -0500 | OpenShift Cherrypick Robot |
 | [2437fccb](https://github.com/openshift-service-mesh/istio/commit/2437fccbf74819f64970f388e807bfa980b50c68) | [release-1.31] S390x/PPC - Fix external IP allocation for ingressgateway LoadBalancer using MetalLB ([#1135](https://github.com/openshift-service-mesh/istio/issues/1135)) |  |  | :white_check_mark: |  | 2026-12-13 17:05:29 -0500 | OpenShift Cherrypick Robot |
+| [11dd297d](https://github.com/openshift-service-mesh/istio/commit/11dd297d5562abdd55efb663f09274f573f04662) | Add Sail config for telemetry policy DynamicDNS test ([#818](https://github.com/openshift-service-mesh/istio/issues/818)) ([#1164](https://github.com/openshift-service-mesh/istio/issues/1164)) |  |  | :white_check_mark: |  | 2026-12-23 15:37:26 +0200 | Maxim Babushkin |
+| [60655753](https://github.com/openshift-service-mesh/istio/commit/60655753ebb4aa4f69cb0333c85f9ed44f4db379) | [OSSM-12582](https://issues.redhat.com/browse/OSSM-12582): revert revision status filtering ([#1163](https://github.com/openshift-service-mesh/istio/issues/1163)) |  |  | :x: |  | 2026-12-21 18:24:51 +0200 | Maxim Babushkin |
 ## release-1.30 branch
 | Commit SHA | Title | Upstream PR | Pending Sync | Permanent | Comment | Date | Author |
 | --- | --- | --- | --- | --- | --- | --- |--- |
