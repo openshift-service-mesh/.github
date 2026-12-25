@@ -562,3 +562,9 @@ commits:
     author: Maxim Babushkin
     date: 2026-12-21 18:24:51 +0200
     found: true
+  - sha: 18a580cbc179f63f5360d589264695f700993d28
+    title: '[release-1.31] Automator: Update ztunnel (#1123)'
+    author: openshift-service-mesh-bot
+    date: 2026-12-23 14:05:06 +0000
+    found: true
+    hide: true
